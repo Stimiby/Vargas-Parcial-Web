@@ -1,0 +1,47 @@
+.inscripcion-taller {
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 1.15rem;
+  background: var(--bg);
+}
+
+.inscripcion-taller h2 { margin-bottom: .65rem; }
+.inscripcion-taller p { color: var(--text); line-height: 1.55; }
+.inscripcion-taller p[role='alert'] { color: #922d2d; }
+.inscripcion-taller p[role='status'] { color: var(--accent); font-weight: 700; }
+
+.inscripcion-taller fieldset {
+  display: grid;
+  gap: .85rem;
+  min-width: 0;
+  margin: 1rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.inscripcion-taller label {
+  display: grid;
+  gap: .25rem;
+  font-weight: 650;
+}
+
+.inscripcion-taller input,
+.inscripcion-taller button {
+  width: 100%;
+  padding: .6rem .75rem;
+  border: 1px solid var(--accent-border);
+  border-radius: .6rem;
+  background: var(--bg);
+  color: var(--text-h);
+  font: inherit;
+}
+
+.inscripcion-taller button {
+  background: var(--accent);
+  color: white;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.inscripcion-taller button:disabled { opacity: .7; cursor: wait; }
+.inscripcion-taller [role] { margin-top: .75rem; }

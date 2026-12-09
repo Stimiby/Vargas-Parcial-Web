@@ -1,0 +1,60 @@
+.catalogo-talleres h2 {
+  margin-bottom: 1rem;
+  font-size: clamp(1.6rem, 4vw, 2.25rem);
+  letter-spacing: -.045em;
+}
+
+.catalogo-talleres__estado {
+  padding: 1.25rem;
+  border: 1px dashed var(--accent-border);
+  border-radius: 1rem;
+  background: var(--bg);
+  color: var(--text);
+}
+.catalogo-talleres__estado button { margin-top: .75rem; }
+
+.catalogo-talleres__lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+
+.catalogo-talleres__tarjeta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .55rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent-border);
+  border-radius: 1rem;
+  background: var(--bg);
+  overflow-wrap: anywhere;
+}
+
+.catalogo-talleres__tarjeta h3 { font-size: 1.25rem; }
+.catalogo-talleres__tarjeta p { color: var(--text); }
+.catalogo-talleres__tarjeta p:last-of-type { margin-bottom: .75rem; }
+
+.catalogo-talleres__tarjeta[data-seleccionado='true'] {
+  background: var(--accent-bg);
+  border-color: var(--accent);
+}
+
+.catalogo-talleres__boton {
+  margin-top: auto;
+  padding: .6rem .8rem;
+  border: 1px solid var(--accent);
+  border-radius: .6rem;
+  background: var(--bg);
+  color: var(--accent);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.catalogo-talleres__boton:hover,
+.catalogo-talleres__boton[aria-pressed='true'] {
+  background: var(--accent);
+  color: white;
+}
